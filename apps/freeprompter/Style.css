@@ -68,7 +68,6 @@ button:hover, .support:hover { background: var(--controlHover); color: var(--tex
 }
 .brand {
   min-height: 32px;
-  gap: 7px;
   color: var(--soft);
   font-weight: 700;
   justify-content: center;
@@ -194,7 +193,6 @@ header {
   margin: 24px auto 12px;
 }
 header .brand { font-size: 16px; }
-header .brand img { width: 30px; height: 30px; }
 header > a:last-child { background: var(--control); padding: 9px 14px; border-radius: 5px; }
 header > a:last-child:hover { background: var(--controlHover); }
 .policy {
