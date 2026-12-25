@@ -4,12 +4,28 @@
       "src": "^/apps/freeprompter/privacy(/index[.]html|/)?$",
       "has": [{ "type": "host", "value": "savith.online" }],
       "status": 308,
-      "headers": { "Location": "https://freeprompter.savith.online/" }
+      "headers": { "Location": "https://freeprompter.savith.online/privacy" }
     },
     {
       "src": "^/$",
       "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
+      "dest": "/apps/freeprompter/index.html"
+    },
+    {
+      "src": "^/privacy/?$",
+      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
       "dest": "/apps/freeprompter/privacy/index.html"
+    },
+    {
+      "src": "^/((Icon|Library|Settings|Subtitles)[.]png|Style[.]css|Demo[.]js)$",
+      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
+      "dest": "/apps/freeprompter/$1"
+    },
+    {
+      "src": "^/.*$",
+      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
+      "status": 302,
+      "headers": { "Location": "https://freeprompter.savith.online/" }
     }
   ]
 }
