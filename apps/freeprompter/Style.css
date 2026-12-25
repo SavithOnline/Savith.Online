@@ -9,8 +9,7 @@
   --soft: #dfdedd;
   --muted: #a3a19e;
   --line: #3c3a38;
-  --accentHover: #a3d160;
-  --accentDeep: #45753c;
+  --accent: #8ed5ff;
   --sidebarW: 160px;
 }
 
@@ -46,8 +45,8 @@ button, .support {
   cursor: pointer;
 }
 button:hover, .support:hover { background: var(--controlHover); color: var(--text); }
-:focus-visible { outline: 2px solid var(--accentHover); outline-offset: 2px; }
-::selection { background: var(--accentDeep); color: var(--text); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+::selection { background: var(--accent); color: var(--panelTop); }
 
 /* Navigation */
 .sidebar {
@@ -111,7 +110,7 @@ button:hover, .support:hover { background: var(--controlHover); color: var(--tex
   letter-spacing: -.035em;
   color: var(--text);
 }
-.pane h1 span, .pane h2 span { color: var(--accentHover); }
+.pane h1 span, .pane h2 span { color: var(--accent); }
 .pane p {
   font-size: 16px;
   font-weight: 400;
@@ -129,29 +128,31 @@ button:hover, .support:hover { background: var(--controlHover); color: var(--tex
   font-weight: 500;
 }
 .pane li:last-child { padding-bottom: 0; }
-.pane li svg { color: var(--accentHover); width: 24px; height: 24px; }
+.pane li svg { color: var(--accent); width: 24px; height: 24px; }
 .pane li strong, dt { display: block; color: var(--text); font-size: 16px; font-weight: 700; }
 dt { border-top: 1px solid var(--line); padding: 12px 0 3px; }
 dd { color: var(--soft); margin-bottom: 12px; font-weight: 400; }
 dd:last-child { margin-bottom: 0; }
 .download { margin-top: auto; padding: 0 16px 19px; }
 .go {
+  --accent: #a3d160;
+  --buttonShadow: #45753c;
   gap: 9px;
   justify-content: center;
   border-radius: 6px;
   min-height: 50px;
   background: #689438;
-  box-shadow: 0 3px 0 var(--accentDeep);
+  box-shadow: 0 3px 0 var(--buttonShadow);
   font-size: 19px;
   font-weight: 700;
   color: var(--text);
   text-shadow: 0 1px 1px #0005;
 }
-.go:hover { background: var(--accentHover); color: var(--panelTop); text-shadow: none; }
-.go:active { transform: translateY(1px); box-shadow: 0 2px 0 var(--accentDeep); }
+.go:hover { background: var(--accent); color: var(--panelTop); text-shadow: none; }
+.go:active { transform: translateY(1px); box-shadow: 0 2px 0 var(--buttonShadow); }
 .policy a {
   display: inline-block;
-  color: var(--accentHover);
+  color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -180,7 +181,7 @@ header > a:last-child:hover { background: var(--controlHover); }
   box-shadow: 0 2px 6px #0004;
 }
 .policy h1 { color: var(--text); font-size: clamp(24px, 4vw, 34px); line-height: 1.18; text-wrap: balance; }
-.policy h2 { color: var(--accentHover); margin-top: 28px; font-size: 21px; line-height: 1.3; }
+.policy h2 { color: var(--accent); margin-top: 28px; font-size: 21px; line-height: 1.3; }
 .policy p, .policy ul { margin-top: 12px; }
 .policy li { margin-bottom: 8px; }
 .policy time { color: var(--muted); font-size: 14px; }
