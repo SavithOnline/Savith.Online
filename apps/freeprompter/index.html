@@ -2,63 +2,124 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FreePrompter — Free Android teleprompter with no word limit</title>
-  <meta name="description" content="Read your script over your camera preview, set your pace and record on Android. Unlimited words, timed subtitles and offline recording.">
+  <meta name="description" content="Read your script over the camera while you record on Android. FreePrompter works offline with unlimited scripts, adjustable scrolling and timed subtitles.">
+  <meta name="theme-color" content="#100f0d">
   <link rel="canonical" href="https://freeprompter.savith.online/">
   <link rel="icon" href="/Mark.svg">
+  <link rel="preload" href="/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/Instrument.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/Style.css">
 </head>
 <body>
-<header>
-  <a class="brand" href="/"><img src="/Mark.svg" alt="" width="46" height="46">FreePrompter</a>
-  <nav><a href="#features">Features</a><a href="/privacy">Privacy policy</a></nav>
-</header>
-<main>
-  <section class="hero">
-    <div class="intro">
-      <div class="label"><i></i> Android teleprompter</div>
-      <h1>Eyes on the lens.<br><span>Words on cue.</span></h1>
-      <p>Read your script as it scrolls over your camera preview. Record a quick intro or a whole lecture, all on your phone.</p>
-      <div class="actions">
-        <a class="store" href="https://play.google.com/store/apps/details?id=online.savith.freeprompter">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+  <header>
+    <a class="brand" href="/"><img src="/Mark.svg" alt="" width="36" height="36">FreePrompter</a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+      <a href="/privacy">Privacy policy <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="intro">
+        <div class="eyebrow">
+          <svg aria-hidden="true" viewBox="0 0 30 24"><path d="M1 10v4m5-8v12m5-16v20m5-14v8m5-12v16m5-11v6"/></svg>
+          Teleprompter for Android
+        </div>
+        <h1 id="headline">Stay on script.<br><em>Look natural.</em></h1>
+        <p>FreePrompter scrolls your script over the camera preview so you can look into the lens as you record.</p>
+        <a class="store" href="https://play.google.com/store/apps/details?id=online.savith.freeprompter" aria-label="Get FreePrompter on Google Play">
+          <svg aria-hidden="true" viewBox="0 0 32 34"><path d="M2 2.6v28.8L16.2 17zM3.2 1.1 17.5 15.7l4.9-5L6 1.4q-1.6-.9-2.8-.3M3.2 32.9q1.2.6 2.8-.3l16.4-9.3-4.9-5zM18.8 17l5.2 5.3 5.7-3.2q2.9-2.1 0-4.2L24 11.7z"/></svg>
           <span><small>GET IT ON</small>Google Play</span>
         </a>
       </div>
-      <div class="benefits">Free to use <b>·</b> No word limit <b>·</b> Works offline</div>
-    </div>
-    <div class="stage" aria-hidden="true">
-      <div class="rings"></div>
-      <div class="phone">
-        <div class="camera"></div>
-        <div class="excerpt">
-          <p>Before you hit record,</p>
-          <p>take a breath.</p>
-          <p class="focus">Look into the <span>lens.</span></p>
-          <p>Imagine you’re talking</p>
-          <p>to one good friend.</p>
+
+      <div class="visual" role="img" aria-label="Illustration of a presenter looking into the camera with her script highlighted above her face.">
+        <div class="waves"></div>
+        <div class="device">
+          <div class="screen">
+            <img src="/Presenter.webp" alt="" width="941" height="1672" fetchpriority="high">
+            <div class="record"><i></i> REC <time>00:12</time></div>
+            <div class="script">
+              <span>Here’s what I wish I knew</span>
+              <strong>before my <b>first video.</b></strong>
+              <span>Start with a story.</span>
+            </div>
+            <div class="monitor">
+              <svg viewBox="0 0 24 24"><path d="M9 18h6m-3-4v4m-6-8a6 6 0 0 0 12 0"/><rect x="9" y="2" width="6" height="11" rx="3"/></svg>
+              <span class="level"></span>
+              <span>4K</span>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-  <section id="features">
-    <div class="label">Inside FreePrompter</div>
-    <h2>From first draft to final take.</h2>
-    <div class="cards">
-      <article><h3>Bring your script</h3><p>Paste a draft or write it on your phone. Keep every script in one library, however long it gets.</p><img src="/Library.png" loading="lazy" alt="FreePrompter script library"></article>
-      <article><h3>Find your pace</h3><p>Set your words per minute, change the type size and highlight the word you’re reading.</p><img src="/Settings.png" loading="lazy" alt="Reading settings in FreePrompter"></article>
-      <article><h3>Hit a precise cue</h3><p>Import an SRT subtitle file, fine-tune the timings and read each line as its cue appears.</p><img src="/Subtitles.png" loading="lazy" alt="Subtitle editor with timed cues"></article>
-    </div>
-  </section>
-  <section class="privacy">
-    <div class="label">Privacy</div>
-    <h2>Your takes stay on your phone.</h2>
-    <p>Record offline without an account. You decide which videos to share.</p>
-    <a href="/privacy">Read the FreePrompter privacy policy →</a>
-    <details><summary>View the full privacy policy here</summary><iframe loading="lazy" title="FreePrompter privacy policy" src="/privacy#policy"></iframe></details>
-  </section>
-</main>
-<footer><strong>FreePrompter</strong><a href="mailto:SavithOnline@gmail.com">Contact support</a><a href="/privacy">Privacy policy</a></footer>
+    </section>
+
+    <ul class="highlights" aria-label="App highlights">
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 16C12 11 11 9.5 8 9.5A6.5 6.5 0 0 0 8 22.5C14 22.5 18 9.5 24 9.5A6.5 6.5 0 0 1 24 22.5C21 22.5 20 21 16 16Z"/></svg>No word limit</li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="7" width="19" height="18" rx="4"/><path d="m21 13 7-4q2-1 2 1v12q0 2-2 1l-7-4Z"/></svg>Up to 4K video</li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 3 29 29M2 11q2-2 5-3.2M12 6.5q10-2 18 4.5M6.5 16q3-2.5 6-2.8M19 13q3 .2 6.5 3M11 21q5-4 10 0"/><circle cx="16" cy="26" r="1" fill="currentColor"/></svg>Works offline</li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 27 6v8q0 10-11 16Q5 24 5 14V6Z"/><path d="m11 15 3.5 3.5 7-7"/></svg>No ads</li>
+    </ul>
+
+    <section id="features" aria-labelledby="feature-title">
+      <div class="eyebrow">Inside FreePrompter</div>
+      <h2 id="feature-title">From script to <em>screen.</em></h2>
+      <div class="guide">
+        <div class="steps">
+          <details name="feature" open>
+            <summary><span>01</span>Write your script</summary>
+            <p>Write on your phone or paste a finished draft. Your whole script fits in one place, from a 30-second intro to a full lecture.</p>
+          </details>
+          <details name="feature">
+            <summary><span>02</span>Set your pace</summary>
+            <p>Adjust the scroll speed, make the type bigger or highlight the word you’re reading. Set a countdown so you have time to get in position.</p>
+          </details>
+          <details name="feature">
+            <summary><span>03</span>Time your subtitles</summary>
+            <p>Import an SRT file and let each line appear on cue. Fine-tune the wording and timing, then export the subtitles for your video.</p>
+          </details>
+        </div>
+        <div class="shots">
+          <img src="/Library.png" alt="FreePrompter script library" width="720" height="1560" loading="lazy">
+          <img src="/Settings.png" alt="Scroll speed, type size and recording settings" width="720" height="1560" loading="lazy">
+          <img src="/Subtitles.png" alt="Subtitle editor with individual timed cues" width="720" height="1560" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <div>
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faq-title">Before you <br><em>hit record.</em></h2>
+      </div>
+      <div>
+        <details>
+          <summary>Is FreePrompter free?</summary>
+          <p>Yes. You can write scripts of any length and record videos for free. An optional one-time Pro purchase adds a floating prompter for other apps and custom fonts.</p>
+        </details>
+        <details>
+          <summary>Which phones can I use?</summary>
+          <p>FreePrompter runs on Android 8.0 and later. You can record with the front or rear camera. The maximum resolution, including 4K, depends on your device and camera.</p>
+        </details>
+        <details>
+          <summary>Can I control it hands-free?</summary>
+          <p>Yes. Pair a compatible Bluetooth clicker with your phone and enable remote control in settings to start, pause or go back a cue.</p>
+        </details>
+        <details>
+          <summary>Where do my videos go?</summary>
+          <p>Recordings stay on your device until you choose to share or export them. You can record offline without an account. <a href="/privacy">Read the privacy policy</a>.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="/"><img src="/Mark.svg" width="32" height="32" alt="">FreePrompter</a>
+    <a href="mailto:SavithOnline@gmail.com">Contact support</a>
+    <a href="/privacy">Privacy policy</a>
+  </footer>
 </body>
 </html>
