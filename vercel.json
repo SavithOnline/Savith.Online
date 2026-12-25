@@ -22,6 +22,11 @@
       "dest": "/apps/freeprompter/$1"
     },
     {
+      "src": "^/favicon[.]ico$",
+      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
+      "status": 404
+    },
+    {
       "src": "^/.*$",
       "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
       "status": 302,
