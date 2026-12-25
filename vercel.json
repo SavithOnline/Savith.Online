@@ -1,9 +1,9 @@
 {
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
+      "src": "^/$",
       "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
-      "destination": "/apps/freeprompter/privacy/index.html"
+      "dest": "/apps/freeprompter/privacy/index.html"
     }
   ]
 }
