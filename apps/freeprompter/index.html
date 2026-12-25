@@ -5,60 +5,204 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>FreePrompter — Free Android teleprompter with no word limit</title>
   <meta name="description" content="Read your script over your camera preview, set your pace and record on Android. Unlimited words, timed subtitles and offline recording.">
+  <meta name="theme-color" content="#302e2b">
   <link rel="canonical" href="https://freeprompter.savith.online/">
   <link rel="icon" href="/Mark.svg">
   <link rel="stylesheet" href="/Style.css">
 </head>
 <body>
-<header>
-  <a class="brand" href="/"><img src="/Mark.svg" alt="" width="46" height="46">FreePrompter</a>
-  <nav><a href="#features">Features</a><a href="/privacy">Privacy policy</a></nav>
-</header>
-<main>
-  <section class="hero">
-    <div class="intro">
-      <div class="label"><i></i> Android teleprompter</div>
-      <h1>Eyes on the lens.<br><span>Words on cue.</span></h1>
-      <p>Read your script as it scrolls over your camera preview. Record a quick intro or a whole lecture, all on your phone.</p>
-      <div class="actions">
-        <a class="store" href="https://play.google.com/store/apps/details?id=online.savith.freeprompter">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
-          <span><small>GET IT ON</small>Google Play</span>
-        </a>
-      </div>
-      <div class="benefits">Free to use <b>·</b> No word limit <b>·</b> Works offline</div>
+  <aside class="sidebar">
+    <a class="brand" href="/"><img src="/Mark.svg" width="24" height="24" alt="">FreePrompter</a>
+    <nav class="modes" aria-label="App previews">
+      <button aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-8 9 8v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/></svg>
+        Overview
+      </button>
+      <button aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h11l5 5v15H4zM14 2v6h6M8 12h8m-8 5h6"/></svg>
+        Scripts
+      </button>
+      <button aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>
+        Reading
+      </button>
+      <button aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M6 12h4m4 0h4M6 16h12"/></svg>
+        Subtitles
+      </button>
+    </nav>
+    <div class="links">
+      <a href="/privacy">Privacy policy</a>
+      <a class="support" href="mailto:SavithOnline@gmail.com"><span>Contact&nbsp;</span>support</a>
     </div>
-    <div class="stage" aria-hidden="true">
-      <div class="rings"></div>
-      <div class="phone">
-        <div class="camera"></div>
-        <div class="excerpt">
-          <p>Before you hit record,</p>
-          <p>take a breath.</p>
-          <p class="focus">Look into the <span>lens.</span></p>
-          <p>Imagine you’re talking</p>
-          <p>to one good friend.</p>
+  </aside>
+
+  <main class="app">
+    <section class="viewer" aria-label="FreePrompter previews">
+      <div class="platform">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m6 4 2.6 4.3M18 4l-2.6 4.3"/>
+          <path fill="currentColor" stroke="none" d="M1 17a11 11 0 1 1 22 0Z"/>
+          <circle cx="7" cy="12" r="1" fill="var(--accentDeep)" stroke="none"/>
+          <circle cx="17" cy="12" r="1" fill="var(--accentDeep)" stroke="none"/>
+        </svg>
+        Teleprompter for Android
+      </div>
+      <div class="stage">
+        <div class="device">
+          <div class="screen">
+            <div class="excerpt" role="img" aria-label="Teleprompter preview with the current line highlighted near the camera">
+              <span>Before you hit record,</span>
+              <span>take a breath.</span>
+              <strong>Look into the <b>lens.</b></strong>
+              <span>Imagine you’re talking</span>
+              <span>to one good friend.</span>
+            </div>
+            <img hidden src="/Library.png" alt="Saved scripts in the FreePrompter library">
+            <img hidden src="/Settings.png" alt="Reading and recording settings">
+            <img hidden src="/Subtitles.png" alt="Subtitle editor showing timed cues">
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-  <section id="features">
-    <div class="label">Inside FreePrompter</div>
-    <h2>From first draft to final take.</h2>
-    <div class="cards">
-      <article><h3>Bring your script</h3><p>Paste a draft or write it on your phone. Keep every script in one library, however long it gets.</p><img src="/Library.png" loading="lazy" alt="FreePrompter script library"></article>
-      <article><h3>Find your pace</h3><p>Set your words per minute, change the type size and highlight the word you’re reading.</p><img src="/Settings.png" loading="lazy" alt="Reading settings in FreePrompter"></article>
-      <article><h3>Hit a precise cue</h3><p>Import an SRT subtitle file, fine-tune the timings and read each line as its cue appears.</p><img src="/Subtitles.png" loading="lazy" alt="Subtitle editor with timed cues"></article>
-    </div>
-  </section>
-  <section class="privacy">
-    <div class="label">Privacy</div>
-    <h2>Your takes stay on your phone.</h2>
-    <p>Record offline without an account. You decide which videos to share.</p>
-    <a href="/privacy">Read the FreePrompter privacy policy →</a>
-    <details><summary>View the full privacy policy here</summary><iframe loading="lazy" title="FreePrompter privacy policy" src="/privacy#policy"></iframe></details>
-  </section>
-</main>
-<footer><strong>FreePrompter</strong><a href="mailto:SavithOnline@gmail.com">Contact support</a><a href="/privacy">Privacy policy</a></footer>
+      <div class="caption">
+        <span aria-live="polite" aria-atomic="true">
+          <span>Recording preview</span>
+          <span hidden>Script library</span>
+          <span hidden>Reading settings</span>
+          <span hidden>Subtitle editor</span>
+        </span>
+        <div class="pages">
+          <span id="count">1 / 4</span>
+          <button aria-label="Previous preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+          <button aria-label="Next preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="About FreePrompter">
+      <div class="tabs" role="tablist" aria-label="App information">
+        <button role="tab" id="featureTab" aria-controls="features" aria-selected="true">Features</button>
+        <button role="tab" id="privacyTab" aria-controls="privacy" aria-selected="false" tabindex="-1">Privacy</button>
+      </div>
+      <div class="pane" role="tabpanel" id="features" aria-labelledby="featureTab" tabindex="0">
+        <article>
+          <h1>Eyes on the lens.<br><span>Words on cue.</span></h1>
+          <p>Read your script as it scrolls over your camera preview. Record a quick intro or a whole lecture, all on your phone.</p>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12C10 9 8 7 6 7a5 5 0 0 0 0 10C11 17 13 7 18 7a5 5 0 0 1 0 10c-2 0-4-2-6-5Z"/></svg>
+              <div><strong>No word limit</strong>Write or paste your entire script.</div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></svg>
+              <div><strong>Record as you read</strong>Use the front or rear camera.</div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2l20 20M2 8l3-2m4-1q7-1 13 3M5 12q2-2 4-2m6 0 4 2M8 16q4-3 8 0M12 20h.1"/></svg>
+              <div><strong>Works offline</strong>No ads or sign-in required.</div>
+            </li>
+          </ul>
+        </article>
+        <article hidden>
+          <h2>Bring your <span>script.</span></h2>
+          <p>Keep your scripts in one library so you can pick up where you left off between takes.</p>
+          <dl>
+            <dt>Write on your phone</dt>
+            <dd>Start with a blank script or paste a draft from your notes.</dd>
+            <dt>Keep the whole story</dt>
+            <dd>There’s no word limit, even for a full lesson or a long speech.</dd>
+            <dt>Ready for another take?</dt>
+            <dd>Open your saved script, edit a line and record again.</dd>
+          </dl>
+        </article>
+        <article hidden>
+          <h2>Find your <span>pace.</span></h2>
+          <p>Match the prompt to the way you speak. A few small adjustments can make it easier to keep your eyes near the lens.</p>
+          <dl>
+            <dt>Scroll speed</dt>
+            <dd>Choose a speed or set your reading pace in words per minute.</dd>
+            <dt>Text size and position</dt>
+            <dd>Make the words bigger and adjust how much of your screen the script covers.</dd>
+            <dt>Word highlighting</dt>
+            <dd>Follow the current word so you can glance away and find your place again.</dd>
+          </dl>
+        </article>
+        <article hidden>
+          <h2>Hit a precise <span>cue.</span></h2>
+          <p>Use a subtitle file to bring up each line at the moment you need it.</p>
+          <dl>
+            <dt>Import an SRT file</dt>
+            <dd>Open a timed script from your device or create a new one.</dd>
+            <dt>Adjust the timing</dt>
+            <dd>Change the wording or move a cue to give yourself a longer pause.</dd>
+            <dt>Export subtitles</dt>
+            <dd>Share the finished SRT file with your video editor.</dd>
+          </dl>
+        </article>
+      </div>
+      <div hidden class="pane" role="tabpanel" id="privacy" aria-labelledby="privacyTab" tabindex="0">
+        <h2>Your takes stay <span>on your phone.</span></h2>
+        <p>Record offline without an account. You decide which videos to share.</p>
+        <a href="/privacy">Read the FreePrompter privacy policy →</a>
+        <details>
+          <summary>View the full policy here</summary>
+          <iframe loading="lazy" title="FreePrompter privacy policy" src="/privacy#policy"></iframe>
+        </details>
+      </div>
+      <div class="download">
+        <a class="go" href="https://play.google.com/store/apps/details?id=online.savith.freeprompter">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Get it on Google Play
+        </a>
+      </div>
+    </section>
+  </main>
+  <script>
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    const modes = [...document.querySelectorAll('.modes button')];
+    const groups = ['.screen > *', '.caption > span > span', '#features article']
+      .map(selector => document.querySelectorAll(selector));
+    let current = 0;
+
+    function selectTab(selected) {
+      for (const tab of tabs) {
+        const active = tab === selected;
+        tab.setAttribute('aria-selected', active);
+        tab.tabIndex = active ? 0 : -1;
+        document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
+      }
+    }
+
+    function showPreview(index) {
+      current = (index + modes.length) % modes.length;
+      modes.forEach((mode, i) => mode.setAttribute('aria-pressed', i === current));
+      for (const group of groups) {
+        group.forEach((item, i) => item.hidden = i !== current);
+      }
+      document.getElementById('count').textContent = (current + 1) + ' / ' + modes.length;
+      selectTab(tabs[0]);
+    }
+
+    modes.forEach((mode, i) => mode.addEventListener('click', () => showPreview(i)));
+    const [previous, next] = document.querySelectorAll('.pages button');
+    previous.addEventListener('click', () => showPreview(current - 1));
+    next.addEventListener('click', () => showPreview(current + 1));
+    for (const [index, tab] of tabs.entries()) {
+      tab.addEventListener('click', () => selectTab(tab));
+      tab.addEventListener('keydown', event => {
+        let destination;
+        switch (event.key) {
+          case 'ArrowLeft': destination = tabs[(index + tabs.length - 1) % tabs.length]; break;
+          case 'ArrowRight': destination = tabs[(index + 1) % tabs.length]; break;
+          case 'Home': destination = tabs[0]; break;
+          case 'End': destination = tabs[tabs.length - 1]; break;
+          default: return;
+        }
+        event.preventDefault();
+        selectTab(destination);
+        destination.focus();
+      });
+    }
+  </script>
 </body>
 </html>
