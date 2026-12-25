@@ -76,13 +76,12 @@ button:hover, .support:hover { background: var(--controlHover); color: var(--tex
   min-height: 40px;
   padding: 0 12px;
   background: transparent;
-  gap: 12px;
+  justify-content: center;
 }
 .modes button:hover, .modes button[aria-pressed="true"] {
   background: var(--control);
   color: var(--text);
 }
-.modes svg { color: var(--accentHover); width: 18px; }
 .links { margin-top: auto; color: var(--muted); }
 .links a { justify-content: center; min-height: 40px; }
 .support { margin-top: 6px; }
@@ -199,14 +198,14 @@ header > a:last-child:hover { background: var(--controlHover); }
   .links a { min-height: 36px; }
   .support { margin: 0; padding: 0 12px; }
   .modes { grid-column: 1 / -1; grid-template-columns: repeat(4, 1fr); }
-  .modes button { justify-content: center; gap: 7px; padding: 0 4px; }
+  .modes button { padding: 0 4px; }
   .app { margin: 0; padding: 12px; }
   .pane { padding: 22px; }
   .pane h1, .pane h2 { font-size: 32px; }
 }
 
 @media (max-width: 540px) {
-  .modes button { flex-direction: column; font-size: 12px; gap: 4px; padding: 6px 0; }
+  .modes button { font-size: 12px; padding: 6px 0; }
   .links { font-size: 12px; gap: 10px; }
   .support { background: none; padding: 0; }
   .policy { padding: 18px; }
