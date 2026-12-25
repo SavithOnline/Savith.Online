@@ -1,6 +1,12 @@
 {
   "routes": [
     {
+      "src": "^/apps/freeprompter/privacy(/index[.]html|/)?$",
+      "has": [{ "type": "host", "value": "savith.online" }],
+      "status": 308,
+      "headers": { "Location": "https://freeprompter.savith.online/" }
+    },
+    {
       "src": "^/$",
       "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
       "dest": "/apps/freeprompter/privacy/index.html"
