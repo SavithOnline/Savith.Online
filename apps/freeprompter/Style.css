@@ -191,37 +191,49 @@ header > a:last-child:hover { background: var(--controlHover); }
 }
 
 @media (max-width: 900px) {
-  .sidebar {
-    position: static;
-    width: 100%;
-    grid-template: auto auto / auto 1fr;
-    align-items: center;
-    row-gap: 8px;
-    padding: 8px 12px;
+  .home {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
   }
-  .links { grid-area: 1 / 2; display: flex; justify-content: end; gap: 14px; margin: 0; }
-  .links a { min-height: 36px; }
+  .sidebar { display: contents; }
+  .sidebar .brand {
+    min-height: 48px;
+    background: var(--panel);
+  }
+  .modes {
+    grid-template-columns: repeat(4, 1fr);
+    padding: 0 12px 8px;
+    background: var(--panel);
+  }
+  .links {
+    order: 1;
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 6px 12px calc(6px + env(safe-area-inset-bottom));
+    background: var(--panel);
+  }
+  .links a { min-height: 44px; }
   .support { margin: 0; padding: 0 12px; }
-  .modes { grid-column: 1 / -1; grid-template-columns: repeat(4, 1fr); }
   .modes button { padding: 0 4px; }
-  .app { margin: 0; padding: 12px; }
+  .app { margin: 0; padding: 12px; scroll-margin-bottom: 60px; }
+  .go { scroll-margin-bottom: calc(64px + env(safe-area-inset-bottom)); }
   .pane { padding: 22px; }
   .pane h1, .pane h2 { font-size: 32px; }
 }
 
 @media (max-width: 540px) {
   .modes button { font-size: 12px; padding: 6px 0; }
-  .links { font-size: 12px; gap: 10px; }
+  .links { font-size: 13px; }
   .support { background: none; padding: 0; }
   .policy { padding: 18px; }
   .policy ul { padding-left: 20px; }
 }
 
 @media (max-width: 380px) {
-  .sidebar { gap: 6px; }
-  .links { gap: 7px; }
-  .links .support { text-transform: capitalize; }
-  .links .support span { display: none; }
   header .brand { font-size: 13px; }
   header > a:last-child { font-size: 12px; padding-inline: 9px; }
 }
