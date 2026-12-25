@@ -17,7 +17,7 @@
       "dest": "/apps/freeprompter/privacy/index.html"
     },
     {
-      "src": "^/((?:Library|Settings|Subtitles)[.]png|(?:Mark|Wave)[.]svg|Style[.]css|Presenter[.]webp|(?:Manrope|Instrument)[.]woff2|(?:Manrope|Instrument)License[.]txt)$",
+      "src": "^/((Library|Settings|Subtitles)[.]png|Mark[.]svg|Style[.]css)$",
       "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
       "dest": "/apps/freeprompter/$1"
     },
