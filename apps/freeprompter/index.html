@@ -8,13 +8,11 @@
   <link rel="canonical" href="https://freeprompter.savith.online/">
   <link rel="icon" href="/Icon.png">
   <link rel="stylesheet" href="/Style.css">
-  <script defer src="/Demo.js"></script>
 </head>
 <body>
 <header>
   <a class="brand" href="/"><img src="/Icon.png" alt="" width="46" height="46">FreePrompter</a>
   <nav><a href="#features">Features</a><a href="/privacy">Privacy policy</a></nav>
-  <a class="download" href="https://play.google.com/store/apps/details?id=online.savith.freeprompter">Get the app ↗</a>
 </header>
 <main>
   <section class="hero">
@@ -27,24 +25,19 @@
           <svg width="31" height="34" viewBox="0 0 32 34" aria-hidden="true"><path fill="#4285f4" d="M1 1L17 17 1 33Z"/><path fill="#34a853" d="M1 1Q2 -1 6 1L23 11 17 17Z"/><path fill="#fbbc04" d="M23 11L30 15Q33 17 30 19L23 23 17 17Z"/><path fill="#ea4335" d="M23 23L6 33Q2 35 1 33L17 17Z"/></svg>
           <span><small>GET IT ON</small>Google Play</span>
         </a>
-        <button id="try">Try the demo <span aria-hidden="true">→</span></button>
       </div>
       <div class="benefits">Free to use <b>·</b> No word limit <b>·</b> Works offline</div>
     </div>
-    <div class="stage" id="demo">
-      <div class="rings" aria-hidden="true"></div>
+    <div class="stage" aria-hidden="true">
+      <div class="rings"></div>
       <div class="phone">
         <div class="camera"></div>
-        <div class="bar"><span>Script preview</span><button id="edit">Edit script</button></div>
-        <div class="reader"><div id="lines"></div></div>
-        <div class="controls">
-          <label for="speed">Reading speed <output id="rate">130 WPM</output></label>
-          <input type="range" id="speed" min="50" max="250" step="5" value="130">
-          <div class="buttons">
-            <button id="reset" aria-label="Restart script">↺</button>
-            <button id="play" aria-label="Play script"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M6 3L21 12 6 21Z"/></svg></button>
-            <button id="size" aria-label="Change text size">Aa</button>
-          </div>
+        <div class="excerpt">
+          <p>Before you hit record,</p>
+          <p>take a breath.</p>
+          <p class="focus">Look into the <span>lens.</span></p>
+          <p>Imagine you’re talking</p>
+          <p>to one good friend.</p>
         </div>
       </div>
     </div>
@@ -67,13 +60,5 @@
   </section>
 </main>
 <footer><strong>FreePrompter</strong><a href="mailto:SavithOnline@gmail.com">Contact support</a><a href="/privacy">Privacy policy</a></footer>
-<dialog>
-  <form>
-    <h2>Try your own script</h2>
-    <p>Text stays in this tab and clears on reload.</p>
-    <textarea aria-label="Script" required maxlength="5000" rows="8"></textarea>
-    <div class="actions"><button type="button" id="cancel">Cancel</button><button class="download">Load script</button></div>
-  </form>
-</dialog>
 </body>
 </html>

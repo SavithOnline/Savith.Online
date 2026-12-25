@@ -3,11 +3,9 @@
 html{scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;background:#070911;color:#f8faff;font:16px/1.55 "Segoe UI",Arial,sans-serif;overflow-x:clip}
 header,main,footer{width:min(1180px,90%);margin:auto}
-a,button{color:inherit;text-decoration:none;transition:color .2s,background .2s}
-button,textarea{font:inherit}
-button{background:none;border:0;cursor:pointer;padding:0}
-button:hover,a:hover,.privacy a,.bar button,.policy a{color:var(--sky)}
-header,footer,.brand,nav,.actions,.store,.bar,.buttons,.label,.benefits{display:flex;align-items:center}
+a{color:inherit;text-decoration:none;transition:color .2s,background .2s}
+a:hover,.privacy a,.policy a{color:var(--sky)}
+header,footer,.brand,nav,.actions,.store,.label,.benefits{display:flex;align-items:center}
 header,footer{height:92px;gap:36px}
 header{border-bottom:1px solid var(--line)}
 .brand,footer strong{margin-right:auto}
@@ -15,8 +13,6 @@ header{border-bottom:1px solid var(--line)}
 .brand img{clip-path:inset(19% round 10%)}
 nav{gap:36px}
 nav,footer{color:#c4ccdc;font-size:15px}
-.download{padding:10px 20px;background:#ffffff0b;border:1px solid #ffffff38;border-radius:30px;font-weight:600;font-size:15px}
-.download:hover{background:#ffffff18}
 .hero{display:grid;grid-template-columns:56% 44%;align-items:center;min-height:720px;padding:62px 0 80px}
 .label{font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:2.4px;color:var(--sky);gap:12px}
 i{width:8px;height:8px;border-radius:100%;background:var(--sky);box-shadow:0 0 16px #39bfff}
@@ -29,7 +25,6 @@ p{color:var(--muted)}
 .store{gap:12px;background:white;color:#090b13;line-height:1.12;letter-spacing:-.8px;padding:10px 20px;border-radius:13px;font-size:21px}
 .store:hover{color:#14458a;background:#ddf5ff}
 small{display:block;font-size:10px;letter-spacing:1px;margin-bottom:2px}
-#try span{color:var(--sky);margin-left:5px}
 .benefits{gap:12px;color:#acb5cc;font-size:14px;margin-top:26px}
 .benefits b{color:var(--sky)}
 .stage{position:relative;display:grid;place-items:center;isolation:isolate;scroll-margin:24px}
@@ -39,22 +34,10 @@ small{display:block;font-size:10px;letter-spacing:1px;margin-bottom:2px}
 .phone:before{content:"";position:absolute;inset:4px;background:linear-gradient(170deg,#161c2b,#090c15 65%);border:4px solid #020409;z-index:0;border-radius:42px}
 .phone>*{position:relative}
 .camera{width:13px;height:13px;border-radius:50%;background:#030308;box-shadow:inset 0 0 4px #192345;margin:10px auto 13px}
-.bar,.controls{padding:0 22px}
-.bar,.controls label{justify-content:space-between;font-size:13px;color:#b9c4d9;font-weight:600}
-.bar button{padding:7px 0}
-.reader{height:315px;overflow:hidden;margin:12px 0;mask-image:linear-gradient(transparent,#000 26% 74%,transparent)}
-#lines{position:absolute;width:100%;top:50%;font-size:25px;font-weight:600;line-height:1.38;letter-spacing:-.65px;transition:transform .32s ease-out;text-align:center}
-#lines div{padding:10px 16px;color:#747f97;overflow-wrap:anywhere}
-#lines .active{color:white;background:linear-gradient(90deg,#39c3ff2b,#428dff14);box-shadow:inset 3px 0 var(--sky)}
-#lines .spoken{color:var(--sky)}
-.controls label{display:flex}
-output{color:var(--sky);font-variant-numeric:tabular-nums}
-input{width:100%;accent-color:var(--sky);margin:14px 0;cursor:pointer}
-.buttons{justify-content:space-evenly;margin:5px 0 23px}
-.buttons button{width:44px;height:44px;font-size:18px;display:grid;place-items:center}
-#reset{font-size:26px}
-#play{background:var(--sky);width:60px;height:60px;border-radius:50%;fill:#051424;box-shadow:0 0 30px #25b3ff40}
-#play:hover{background:white}
+.excerpt{display:grid;align-content:center;height:clamp(440px,62vh,535px);text-align:center;font-size:clamp(21px,3vw,25px);letter-spacing:-.65px;font-weight:600;mask-image:linear-gradient(transparent 8%,black 40% 60%,transparent 92%)}
+.excerpt p{padding:12px 6px;margin:0}
+.excerpt .focus{color:white;background:linear-gradient(90deg,#39c3ff2b,#428dff14);box-shadow:inset 3px 0 var(--sky)}
+.excerpt span{color:var(--sky)}
 #features,.privacy,footer{border-top:1px solid var(--line)}
 #features,.privacy{padding:85px 0}
 h2{font-size:clamp(34px,4.2vw,58px);margin:18px 0 36px}
@@ -70,11 +53,6 @@ h3{font-size:26px}
 details{margin-top:20px;color:var(--muted)}
 summary{cursor:pointer}
 iframe{margin-top:20px;width:100%;height:65vh;border:1px solid var(--line);border-radius:16px}
-dialog{background:#111626;color:white;border:1px solid var(--line);border-radius:24px;width:min(92%,500px);padding:28px}
-dialog::backdrop{background:#000b}
-dialog h2{font-size:30px;margin:0}
-dialog .actions{margin-top:16px;justify-content:flex-end}
-textarea{width:100%;resize:vertical;background:#070911;border:1px solid #526079;padding:12px;border-radius:10px}
 .policy{max-width:760px;margin:60px auto 100px;font-size:18px;color:#bec8da;overflow-wrap:anywhere}
 .policy h1{font-size:clamp(34px,5vw,56px);color:white}
 .policy h2{font-size:26px;margin:44px 0 16px;color:white;letter-spacing:-.03em}
@@ -94,14 +72,11 @@ textarea{width:100%;resize:vertical;background:#070911;border:1px solid #526079;
   footer{flex-wrap:wrap;font-size:13px}
 }
 @media(max-width:540px){
-  header .download{display:none}
   .brand{font-size:20px}
   .brand img{width:39px;height:39px}
-  .actions{gap:18px;font-size:14px;flex-wrap:wrap}
   .store{padding:9px 14px;font-size:18px}
   .benefits{gap:7px;font-size:12px}
   footer strong{width:100%}
   footer{height:auto;padding:24px 0}
 }
-#lines.initial{transition:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#lines{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
