@@ -2778,6 +2778,10 @@
  */
 html {
   color-scheme: dark;
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
 }
 body {
   background-color: #0a111c;
