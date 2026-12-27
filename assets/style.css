@@ -2832,3 +2832,81 @@ body {
     border-color: var(--color-gray-600);
   }
 }
+
+.menuToggle {
+  display: none;
+}
+
+@media (width < 48rem) {
+  header:has(> .menuToggle) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    margin-block: 1rem 2.5rem;
+    align-items: center;
+  }
+
+  header > div > a {
+    font-size: 1rem;
+  }
+
+  .menuToggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  .menuToggle span,
+  .menuToggle::before,
+  .menuToggle::after {
+    content: "";
+    grid-area: 1 / 1;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+  }
+
+  .menuToggle::before { transform: translateY(-6px); }
+  .menuToggle::after { transform: translateY(6px); }
+  .menuToggle[aria-expanded="true"] span { opacity: 0; }
+  .menuToggle[aria-expanded="true"]::before { transform: rotate(45deg); }
+  .menuToggle[aria-expanded="true"]::after { transform: rotate(-45deg); }
+
+  .menuToggle + nav {
+    grid-column: 1 / -1;
+    display: none;
+  }
+
+  .menuToggle[aria-expanded="true"] + nav {
+    display: grid;
+    padding-top: 8px;
+  }
+
+  .menuToggle + nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    margin: 0;
+    font-size: 1rem;
+    text-decoration: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .menuToggle::before, .menuToggle::after, .menuToggle span {
+      transition: transform 200ms, opacity 200ms;
+    }
+
+    .menuToggle[aria-expanded="true"] + nav {
+      animation: revealMenu 200ms ease-out;
+    }
+  }
+}
+
+@keyframes revealMenu {
+  from { opacity: 0; transform: translateY(-8px); }
+}
