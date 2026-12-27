@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="sky">
+      <stop stop-color="#76cabe"/>
+      <stop offset=".48" stop-color="#356378"/>
+      <stop offset="1" stop-color="#101625"/>
+    </radialGradient>
+    <linearGradient id="ridge" x2="1" y2=".4">
+      <stop stop-color="#11605d"/>
+      <stop offset=".55" stop-color="#142939"/>
+      <stop offset="1" stop-color="#544479"/>
+    </linearGradient>
+    <linearGradient id="valley" x2="0" y2="1">
+      <stop stop-color="#071321"/>
+      <stop offset="1" stop-color="#244956"/>
+    </linearGradient>
+    <path id="wave" d="M-80 310 C220 80 420 790 880 505 S1280 255 1520 350"/>
+    <g id="lines" fill="none" stroke="#98dfda" stroke-width="2">
+      <use href="#wave"/>
+      <use href="#wave" y="13"/>
+      <use href="#wave" y="26"/>
+      <use href="#wave" y="39"/>
+    </g>
+  </defs>
+  <rect width="1440" height="1000" fill="#101625"/>
+  <ellipse cx="420" cy="430" rx="890" ry="510" fill="url(#sky)"/>
+  <path fill="url(#ridge)" d="M-80 310 C220 80 420 790 880 505 S1280 255 1520 350 V1000 H-80Z"/>
+  <g opacity=".4">
+    <use href="#lines"/>
+    <use href="#lines" y="52"/>
+    <use href="#lines" y="104"/>
+  </g>
+  <path fill="url(#valley)" d="M0 430 Q160 400 450 610 T1070 585 Q1300 410 1440 480 V1000 H0Z"/>
+  <path fill="#0a111c" d="M0 860 Q380 520 750 710 T1440 720 V1000 H0Z"/>
+</svg>

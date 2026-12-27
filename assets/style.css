@@ -2780,7 +2780,18 @@ html {
   color-scheme: dark;
 }
 body {
-  background-color: #151515;
+  background-color: #0a111c;
+  isolation: isolate;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: -32px;
+  z-index: -1;
+  pointer-events: none;
+  background: url("./images/Landscape.svg") center / 100% 100% no-repeat;
+  filter: blur(clamp(5px, 1vw, 14px));
+  opacity: .45;
 }
 .text-slate-900 {
   color: var(--color-gray-100);
