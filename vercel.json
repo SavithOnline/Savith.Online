@@ -2,35 +2,18 @@
   "routes": [
     {
       "src": "^/apps/freeprompter/privacy(/index[.]html|/)?$",
-      "has": [{ "type": "host", "value": "savith.online" }],
       "status": 308,
       "headers": { "Location": "https://freeprompter.savith.online/privacy" }
     },
     {
-      "src": "^/$",
-      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
-      "dest": "/apps/freeprompter/index.html"
-    },
-    {
-      "src": "^/privacy/?$",
-      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
-      "dest": "/apps/freeprompter/privacy/index.html"
-    },
-    {
-      "src": "^/((Library|Settings|Subtitles)[.]png|Mark[.]svg|Style[.]css)$",
-      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
-      "dest": "/apps/freeprompter/$1"
-    },
-    {
-      "src": "^/favicon[.]ico$",
-      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
-      "status": 404
-    },
-    {
-      "src": "^/.*$",
-      "has": [{ "type": "host", "value": "freeprompter.savith.online" }],
-      "status": 302,
+      "src": "^/apps/freeprompter(/index[.]html|/)?$",
+      "status": 308,
       "headers": { "Location": "https://freeprompter.savith.online/" }
+    },
+    {
+      "src": "^/apps/freeprompter/(.*)$",
+      "status": 308,
+      "headers": { "Location": "https://freeprompter.savith.online/$1" }
     }
   ]
 }
